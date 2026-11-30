@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Z3X Finance</string>
+    <string name="portal_firestore_database_id" translatable="false">ai-studio-z3xfinanceportal-82937a72-27ea-4b9a-8037-a7be15659dce</string>
+    <string name="device_admin_description">Enforces Z3X Finance device financing contract protections, offline payment deadline locks, and remote compliance controls.</string>
+    <string name="notification_channel_notice_name">Payment &amp; Compliance Notices</string>
+    <string name="notification_channel_notice_desc">Persistent financing notices and stage lockout alerts from Z3X Finance.</string>
+    <string name="notification_channel_watchdog_name">Device Protection Status</string>
+    <string name="notification_channel_watchdog_desc">Background compliance and offline auto-lock monitoring.</string>
+</resources>

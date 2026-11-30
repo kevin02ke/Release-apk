@@ -1,0 +1,6 @@
+{
+  "name": "Z3X Finance Agent",
+  "description": "Android Device Owner (DPC) application for Z3X Finance device financing management, AES-256-GCM FCM command handling, offline auto-lock enforcement, and staged kiosk lockout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
